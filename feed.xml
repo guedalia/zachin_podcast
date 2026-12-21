@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Zachin and Shlichut</title>
+<link>https://guedalia.github.io/zachin_podcast/</link>
+<language>en</language>
+<description>Seven sugyot on zachin, shlichut and gittin: Kiddushin 23, Bava Kamma 110, Yevamot 112, Nedarim 36, Bava Metzia 22, Kiddushin 52, Ketubot 11. Each daf has an English discussion and the Yeshivat Tekoa daf yomi shiur.</description>
+<itunes:author>Zachin and Shlichut</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+<itunes:image href="https://guedalia.github.io/zachin_podcast/cover.png"/>
+<image><url>https://guedalia.github.io/zachin_podcast/cover.png</url><title>Zachin and Shlichut</title><link>https://guedalia.github.io/zachin_podcast/</link></image>
+<item>
+<title>1a. Kiddushin 23: Zachin and Shlichut discussion (English)</title>
+<description>Can a slave appoint an agent? Zachin and shlichut side by side: Rabbi Shimon ben Elazar, "lah lah" from a get, Rabba's question, the Ritva on why agency is not the same as zachin, and what it means for receiving a get.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep1_kiddushin_23.mp3" length="5840928" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep1-discussion</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+</item>
+<item>
+<title>1b. Kiddushin 23: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Kiddushin 23 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/5ce103aa-b961-452a-83ee-e2fe5f60b584.m4a?source=rss&amp;ext=asset.m4a" length="29896891" type="audio/mp4"/>
+<guid isPermaLink="false">zachin-ep1-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:01:00 +0000</pubDate>
+<itunes:duration>00:30:30</itunes:duration>
+</item>
+<item>
+<title>2b. Bava Kamma 110: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Bava Kamma 110 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/1137577a-560c-494b-bd23-ed8fa67bc7df.m4a?source=rss&amp;ext=asset.m4a" length="29815390" type="audio/mp4"/>
+<guid isPermaLink="false">zachin-ep2-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:02:00 +0000</pubDate>
+<itunes:duration>00:30:25</itunes:duration>
+</item>
+<item>
+<title>3b. Yevamot 112: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Yevamot 112 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/288e34dd-da07-4f6b-9154-e6c22e5b561d.mp3?source=rss&amp;ext=asset.mp3" length="25626485" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep3-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:03:00 +0000</pubDate>
+<itunes:duration>00:29:49</itunes:duration>
+</item>
+<item>
+<title>4b. Nedarim 36: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Nedarim 36 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/ba8fc391-1091-4ed8-962e-90c31eef86ca.mp3?source=rss&amp;ext=asset.mp3" length="23914949" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep4-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:04:00 +0000</pubDate>
+<itunes:duration>00:24:54</itunes:duration>
+</item>
+<item>
+<title>5b. Bava Metzia 22: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Bava Metzia 22 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/afb7c087-c162-4829-a4b9-9b8a5b8003c1.m4a?source=rss&amp;ext=asset.m4a" length="30142007" type="audio/mp4"/>
+<guid isPermaLink="false">zachin-ep5-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:05:00 +0000</pubDate>
+<itunes:duration>00:30:45</itunes:duration>
+</item>
+<item>
+<title>6b. Kiddushin 52: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Kiddushin 52 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/a2f1c1b9-b3f5-4359-8752-7a0aa6e5fdbf.m4a?source=rss&amp;ext=asset.m4a" length="31361109" type="audio/mp4"/>
+<guid isPermaLink="false">zachin-ep6-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:06:00 +0000</pubDate>
+<itunes:duration>00:32:00</itunes:duration>
+</item>
+<item>
+<title>7b. Ketubot 11: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
+<description>Daf yomi shiur on Ketubot 11 from Yeshivat Tekoa (original episode, linked from their feed).</description>
+<enclosure url="https://pinecast.com/listen/42604372-63d5-4a79-aefb-68167420f275.mp3?source=rss&amp;ext=asset.mp3" length="26583725" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep7-tekoa</guid>
+<pubDate>Mon, 21 Dec 2026 08:07:00 +0000</pubDate>
+<itunes:duration>00:32:00</itunes:duration>
+</item>
+</channel>
+</rss>
