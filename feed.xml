@@ -13,8 +13,8 @@
 <item>
 <title>1a. Kiddushin 23: Zachin and Shlichut discussion (English)</title>
 <description>Can a slave appoint an agent? Zachin and shlichut side by side: Rabbi Shimon ben Elazar, "lah lah" from a get, Rabba's question, the Ritva on why agency is not the same as zachin, and what it means for receiving a get.</description>
-<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep1_kiddushin_23.mp3" length="5840928" type="audio/mpeg"/>
-<guid isPermaLink="false">zachin-ep1-discussion</guid>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep1_kiddushin_23_v2.mp3" length="6489792" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep1-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
@@ -41,11 +41,18 @@
 <itunes:duration>00:30:25</itunes:duration>
 </item>
 <item>
+<title>3a. Yevamot 112: Zachin and Shlichut discussion (English)</title>
+<description>Mishnah Yevamot 14:1: divorce by gesture, the wife who becomes deaf versus the shotah, Rabbi Yochanan ben Nuri's challenge, Rabbi Yochanan ben Gudgeda's testimony. A woman can be divorced without her consent, but that is not zachin: Tosafot, the Meiri, the Rambam on zechiya versus agency.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep3_yevamot_112_v2.mp3" length="6948000" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep3-discussion-v2</guid>
+<pubDate>Mon, 21 Dec 2026 08:04:00 +0000</pubDate>
+</item>
+<item>
 <title>3b. Yevamot 112: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
 <description>Daf yomi shiur on Yevamot 112 from Yeshivat Tekoa (original episode, linked from their feed).</description>
 <enclosure url="https://pinecast.com/listen/288e34dd-da07-4f6b-9154-e6c22e5b561d.mp3?source=rss&amp;ext=asset.mp3" length="25626485" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep3-tekoa</guid>
-<pubDate>Mon, 21 Dec 2026 08:04:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:05:00 +0000</pubDate>
 <itunes:duration>00:29:49</itunes:duration>
 </item>
 <item>
@@ -53,7 +60,7 @@
 <description>Daf yomi shiur on Nedarim 36 from Yeshivat Tekoa (original episode, linked from their feed).</description>
 <enclosure url="https://pinecast.com/listen/ba8fc391-1091-4ed8-962e-90c31eef86ca.mp3?source=rss&amp;ext=asset.mp3" length="23914949" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep4-tekoa</guid>
-<pubDate>Mon, 21 Dec 2026 08:05:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:06:00 +0000</pubDate>
 <itunes:duration>00:24:54</itunes:duration>
 </item>
 <item>
@@ -61,7 +68,7 @@
 <description>Daf yomi shiur on Bava Metzia 22 from Yeshivat Tekoa (original episode, linked from their feed).</description>
 <enclosure url="https://pinecast.com/listen/afb7c087-c162-4829-a4b9-9b8a5b8003c1.m4a?source=rss&amp;ext=asset.m4a" length="30142007" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep5-tekoa</guid>
-<pubDate>Mon, 21 Dec 2026 08:06:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:07:00 +0000</pubDate>
 <itunes:duration>00:30:45</itunes:duration>
 </item>
 <item>
@@ -69,7 +76,7 @@
 <description>Daf yomi shiur on Kiddushin 52 from Yeshivat Tekoa (original episode, linked from their feed).</description>
 <enclosure url="https://pinecast.com/listen/a2f1c1b9-b3f5-4359-8752-7a0aa6e5fdbf.m4a?source=rss&amp;ext=asset.m4a" length="31361109" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep6-tekoa</guid>
-<pubDate>Mon, 21 Dec 2026 08:07:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:08:00 +0000</pubDate>
 <itunes:duration>00:32:00</itunes:duration>
 </item>
 <item>
@@ -77,7 +84,7 @@
 <description>Daf yomi shiur on Ketubot 11 from Yeshivat Tekoa (original episode, linked from their feed).</description>
 <enclosure url="https://pinecast.com/listen/42604372-63d5-4a79-aefb-68167420f275.mp3?source=rss&amp;ext=asset.mp3" length="26583725" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep7-tekoa</guid>
-<pubDate>Mon, 21 Dec 2026 08:08:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:09:00 +0000</pubDate>
 <itunes:duration>00:32:00</itunes:duration>
 </item>
 </channel>
