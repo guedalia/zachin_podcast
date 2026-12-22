@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Zachin and Shlichut: English discussions</title>
+<link>https://guedalia.github.io/zachin_podcast/</link>
+<language>en</language>
+<description>The seven English discussions on zachin, shlichut and gittin, in order: Kiddushin 23, Bava Kamma 110, Yevamot 112, Nedarim 36, Bava Metzia 22, Kiddushin 52, Ketubot 11.</description>
+<itunes:author>Zachin and Shlichut</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>serial</itunes:type>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+<itunes:image href="https://guedalia.github.io/zachin_podcast/cover.png"/>
+<image><url>https://guedalia.github.io/zachin_podcast/cover.png</url><title>Zachin and Shlichut: English discussions</title><link>https://guedalia.github.io/zachin_podcast/</link></image>
+<item>
+<title>1a. Kiddushin 23: Zachin and Shlichut discussion (English)</title>
+<description>Can a slave appoint an agent? Zachin and shlichut side by side: Rabbi Shimon ben Elazar, "lah lah" from a get, Rabba's question, the Ritva on why agency is not the same as zachin, and what it means for receiving a get.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep1_kiddushin_23_v2.mp3" length="6489792" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep1-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:01:00 +0000</pubDate>
+<itunes:episode>1</itunes:episode>
+</item>
+<item>
+<title>2a. Bava Kamma 110: Zachin and Shlichut discussion (English)</title>
+<description>An old or sick kohen appoints an agent only for what he can do himself; gezel hager reaches the kohanim as a gift, not through agency; "tav lemeitav tan du"; is zachin agency (Tosafot) or its own rule (Rashba, Ketzot 105); is a get a zechut (Yam shel Shlomo, Achiezer, Igrot Moshe).</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep2_bava_kamma_110.mp3" length="6077952" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep2-discussion-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:02:00 +0000</pubDate>
+<itunes:episode>2</itunes:episode>
+</item>
+<item>
+<title>3a. Yevamot 112: Zachin and Shlichut discussion (English)</title>
+<description>Mishnah Yevamot 14:1: divorce by gesture, the wife who becomes deaf versus the shotah, Rabbi Yochanan ben Nuri's challenge, Rabbi Yochanan ben Gudgeda's testimony. A woman can be divorced without her consent, but that is not zachin: Tosafot, the Meiri, the Rambam on zechiya versus agency.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep3_yevamot_112_v2.mp3" length="6948000" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep3-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:03:00 +0000</pubDate>
+<itunes:episode>3</itunes:episode>
+</item>
+<item>
+<title>4a. Nedarim 36: Zachin and Shlichut discussion (English)</title>
+<description>Separating terumah from your own produce for a friend without his knowledge: zachin, or "it is his mitzvah and he wants to do it himself"? "Kol harotzeh litrom" and tovat hana'ah; general permission versus appointment (Ritva, Ran, Rosh); Tosafot and the Rashba; Minchat Shlomo, Chazon Ish, Achiezer, the Taz and Yabia Omer.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep4_nedarim_36_v2.mp3" length="6810336" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep4-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:04:00 +0000</pubDate>
+<itunes:episode>4</itunes:episode>
+</item>
+<item>
+<title>5a. Bava Metzia 22: Zachin and Shlichut discussion (English)</title>
+<description>Terumah separated without the owner's knowledge: "gam atem", Rava's appointed agent, "go to the better produce", and the sharecropper story: words said out of embarrassment are not consent. Ritva, Ketzot 105, Tzemach Tzedek; Merchashet, Minchat Shlomo and Shulchan Aruch EH 140:5 on gittin.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep5_bava_metzia_22_v2.mp3" length="6890400" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep5-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:05:00 +0000</pubDate>
+<itunes:episode>5</itunes:episode>
+</item>
+<item>
+<title>6a. Kiddushin 52: Zachin and Shlichut discussion (English)</title>
+<description>Betrothing with produce that is not clearly yours: the sharecropper's onions, handful versus bundle, the brewer's sediment, "he said it only out of embarrassment". Rosh, Ran, Rambam, Rashi, Tosafot, Ritva; zechiya cannot supply authority the actor lacked (Heichal Yitzchak, Tzitz Eliezer).</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep6_kiddushin_52_v2.mp3" length="6569856" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep6-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:06:00 +0000</pubDate>
+<itunes:episode>6</itunes:episode>
+</item>
+<item>
+<title>7a. Ketubot 11: Zachin and Shlichut discussion (English)</title>
+<description>A minor converted "al da'at beit din" because it is a zechut, and her right to protest at majority: Rav Huna, Rav Yosef, Abaye and Rava on the ketubah and the fine. Rashi, Rosh, Ran, Ritva, Rashba, Tosafot, Shulchan Aruch YD 268:7. Ends with a wrap-up of all seven dapim.</description>
+<enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep7_ketubot_11_v2.mp3" length="7811136" type="audio/mpeg"/>
+<guid isPermaLink="false">zachin-ep7-discussion-v2-d</guid>
+<pubDate>Mon, 21 Dec 2026 08:07:00 +0000</pubDate>
+<itunes:episode>7</itunes:episode>
+</item>
+</channel>
+</rss>
