@@ -7,6 +7,7 @@
 <description>Seven sugyot on zachin, shlichut and gittin: Kiddushin 23, Bava Kamma 110, Yevamot 112, Nedarim 36, Bava Metzia 22, Kiddushin 52, Ketubot 11. Each daf has an English discussion and the Yeshivat Tekoa daf yomi shiur.</description>
 <itunes:author>Zachin and Shlichut</itunes:author>
 <itunes:explicit>false</itunes:explicit>
+<itunes:type>serial</itunes:type>
 <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
 <itunes:image href="https://guedalia.github.io/zachin_podcast/cover.png"/>
 <image><url>https://guedalia.github.io/zachin_podcast/cover.png</url><title>Zachin and Shlichut</title><link>https://guedalia.github.io/zachin_podcast/</link></image>
@@ -16,6 +17,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep1_kiddushin_23_v2.mp3" length="6489792" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep1-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:01:00 +0000</pubDate>
+<itunes:episode>1</itunes:episode>
 </item>
 <item>
 <title>2a. Bava Kamma 110: Zachin and Shlichut discussion (English)</title>
@@ -23,6 +25,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep2_bava_kamma_110.mp3" length="6077952" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep2-discussion</guid>
 <pubDate>Mon, 21 Dec 2026 08:02:00 +0000</pubDate>
+<itunes:episode>2</itunes:episode>
 </item>
 <item>
 <title>3a. Yevamot 112: Zachin and Shlichut discussion (English)</title>
@@ -30,6 +33,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep3_yevamot_112_v2.mp3" length="6948000" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep3-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:03:00 +0000</pubDate>
+<itunes:episode>3</itunes:episode>
 </item>
 <item>
 <title>4a. Nedarim 36: Zachin and Shlichut discussion (English)</title>
@@ -37,6 +41,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep4_nedarim_36_v2.mp3" length="6810336" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep4-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:04:00 +0000</pubDate>
+<itunes:episode>4</itunes:episode>
 </item>
 <item>
 <title>5a. Bava Metzia 22: Zachin and Shlichut discussion (English)</title>
@@ -44,6 +49,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep5_bava_metzia_22_v2.mp3" length="6890400" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep5-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:05:00 +0000</pubDate>
+<itunes:episode>5</itunes:episode>
 </item>
 <item>
 <title>6a. Kiddushin 52: Zachin and Shlichut discussion (English)</title>
@@ -51,6 +57,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep6_kiddushin_52_v2.mp3" length="6569856" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep6-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:06:00 +0000</pubDate>
+<itunes:episode>6</itunes:episode>
 </item>
 <item>
 <title>7a. Ketubot 11: Zachin and Shlichut discussion (English)</title>
@@ -58,6 +65,7 @@
 <enclosure url="https://guedalia.github.io/zachin_podcast/zachin_ep7_ketubot_11_v2.mp3" length="7811136" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep7-discussion-v2</guid>
 <pubDate>Mon, 21 Dec 2026 08:07:00 +0000</pubDate>
+<itunes:episode>7</itunes:episode>
 </item>
 <item>
 <title>1b. Kiddushin 23: Yeshivat Tekoa daf yomi shiur (Hebrew)</title>
@@ -65,6 +73,7 @@
 <enclosure url="https://pinecast.com/listen/5ce103aa-b961-452a-83ee-e2fe5f60b584.m4a?source=rss&amp;ext=asset.m4a" length="29896891" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep1-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:01:00 +0000</pubDate>
+<itunes:episode>8</itunes:episode>
 <itunes:duration>00:30:30</itunes:duration>
 </item>
 <item>
@@ -73,6 +82,7 @@
 <enclosure url="https://pinecast.com/listen/1137577a-560c-494b-bd23-ed8fa67bc7df.m4a?source=rss&amp;ext=asset.m4a" length="29815390" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep2-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:02:00 +0000</pubDate>
+<itunes:episode>9</itunes:episode>
 <itunes:duration>00:30:25</itunes:duration>
 </item>
 <item>
@@ -81,6 +91,7 @@
 <enclosure url="https://pinecast.com/listen/288e34dd-da07-4f6b-9154-e6c22e5b561d.mp3?source=rss&amp;ext=asset.mp3" length="25626485" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep3-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:03:00 +0000</pubDate>
+<itunes:episode>10</itunes:episode>
 <itunes:duration>00:29:49</itunes:duration>
 </item>
 <item>
@@ -89,6 +100,7 @@
 <enclosure url="https://pinecast.com/listen/ba8fc391-1091-4ed8-962e-90c31eef86ca.mp3?source=rss&amp;ext=asset.mp3" length="23914949" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep4-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:04:00 +0000</pubDate>
+<itunes:episode>11</itunes:episode>
 <itunes:duration>00:24:54</itunes:duration>
 </item>
 <item>
@@ -97,6 +109,7 @@
 <enclosure url="https://pinecast.com/listen/afb7c087-c162-4829-a4b9-9b8a5b8003c1.m4a?source=rss&amp;ext=asset.m4a" length="30142007" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep5-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:05:00 +0000</pubDate>
+<itunes:episode>12</itunes:episode>
 <itunes:duration>00:30:45</itunes:duration>
 </item>
 <item>
@@ -105,6 +118,7 @@
 <enclosure url="https://pinecast.com/listen/a2f1c1b9-b3f5-4359-8752-7a0aa6e5fdbf.m4a?source=rss&amp;ext=asset.m4a" length="31361109" type="audio/mp4"/>
 <guid isPermaLink="false">zachin-ep6-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:06:00 +0000</pubDate>
+<itunes:episode>13</itunes:episode>
 <itunes:duration>00:32:00</itunes:duration>
 </item>
 <item>
@@ -113,6 +127,7 @@
 <enclosure url="https://pinecast.com/listen/42604372-63d5-4a79-aefb-68167420f275.mp3?source=rss&amp;ext=asset.mp3" length="26583725" type="audio/mpeg"/>
 <guid isPermaLink="false">zachin-ep7-tekoa</guid>
 <pubDate>Mon, 21 Dec 2026 09:07:00 +0000</pubDate>
+<itunes:episode>14</itunes:episode>
 <itunes:duration>00:32:00</itunes:duration>
 </item>
 </channel>
